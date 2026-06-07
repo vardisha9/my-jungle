@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <title>My Jungle - Sharon Vardi</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== SPLASH SCREEN ===== -->
+  <div id="splash-screen">
+    <h1 id="splash-title">🌿 Welcome to Sharon's Jungle 🌿</h1>
+    <p id="splash-sub">Click to enter the jungle...</p>
+    <button id="enter-btn">Enter</button>
+  </div>
+
+  <!-- ===== MAIN CONTENT (hidden until splash is dismissed) ===== -->
+  <div id="main-content" class="hidden">
+    <h1 id="title">Welcome to Sharon's Jungle! 🌿</h1>
+    <p id="para1">Press a key or click an animal!</p>
+
+    <div class="set">
+      <button class="Q dog animal">Q</button>
+      <button class="E cat animal">E</button>
+      <button class="R chicken animal">R</button>
+      <button class="T cow animal">T</button>
+      <button class="U lion animal">U</button>
+      <button class="I elephant animal">I</button>
+      <button class="O sheep animal">O</button>
+    </div>
+
+    <!-- counter section - powered by localStorage -->
+    <div id="counter-section">
+      <h2 id="counter-title">🏆 Most clicked animal</h2>
+      <p id="most-clicked">None yet!</p>
+      <button id="reset-btn">Reset Counts</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
